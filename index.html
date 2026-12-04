@@ -185,7 +185,7 @@ $('#spin').onclick=function(){if(spinning)return;spinning=true;$('#blessing').te
 setTimeout(function(){var idx=Math.floor((((360-(rot%360))%360))/45)%8;$('#blessing').textContent='May you be blessed with '+bl[idx].toLowerCase()+'. ✦';burst(innerWidth/2,innerHeight*.45,100);spinning=false},5200)};
 /* gallery */
 var gal=$('#gal'),lb=$('#lb');
-for(var k=1;k<=6;k++){var d=document.createElement('div');d.className='pic';d.innerHTML='<i>Photo '+k+'<br>images/photo'+k+'.jpg</i><img src="images/photo'+k+'.jpg" alt="Zunera, photo '+k+'" onerror="this.remove()">';
+for(var k=1;k<=5;k++){var d=document.createElement('div');d.className='pic';d.innerHTML='<i>Photo '+k+'<br>images/photo'+k+'.jpg</i><img src="images/photo'+k+'.jpg" alt="Zunera, photo '+k+'" onerror="this.remove()">';
 d.onclick=function(){var im=this.querySelector('img');if(im){lb.querySelector('img').src=im.src;lb.classList.add('on')}};gal.appendChild(d)}
 lb.onclick=function(){lb.classList.remove('on')};
 /* music */
